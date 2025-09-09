@@ -1,0 +1,389 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+#sobre,
+#inicio,
+#contato {
+  background-color: #070a14;
+}
+
+nav {
+  background-color: #070a14;
+  display: flex;
+  align-items: center;
+  padding: 9px 50px;
+  position: fixed;
+  width: 100%;
+  z-index: 999999999;
+}
+
+.container-links {
+  display: flex;
+  width: 50%;
+}
+.container-btn {
+  display: flex;
+  width: 50%;
+  justify-content: end;
+}
+.container-btn a {
+  padding: 10px 15px;
+  background-color: #f0b35b;
+  border: 0;
+  font-weight: bolder;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #070a14;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.container-links img {
+  margin: 0 70px 0 0;
+  object-fit: cover;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.nav-links li {
+  list-style: none;
+  font-size: 1em;
+}
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+.banner {
+  background: url("./img/Banner-infor.png") no-repeat center/cover;
+  display: flex;
+  height: 90vh;
+  align-items: center;
+}
+
+.container-informacoes {
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+}
+
+.container-informacoes h1 {
+  color: white;
+  text-shadow: 4px 4px #0000009a;
+  font-size: 2.6em;
+  width: 60%;
+  text-align: center;
+}
+.container-informacoes p {
+  font-size: 1em;
+  color: #e9e9e9;
+}
+.container-informacoes a {
+  padding: 10px 70px;
+  background-color: #f0b35b;
+  border: 0;
+  font-weight: bolder;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #070a14;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.container-sobre {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  padding: 100px 0;
+}
+.img-ilustration {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.img-ilustration img {
+  width: 85%;
+}
+
+.text-sobre {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+.text-sobre h2 {
+  font-size: 3em;
+  margin: 0 0 15px;
+}
+.text-sobre p {
+  text-align: justify;
+  width: 92%;
+  margin: 0 0 20px;
+  font-size: 1em;
+}
+.text-sobre p:nth-child(5) {
+  font-weight: bold;
+}
+
+.container-servicos {
+  padding: 70px 0;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+}
+
+.container-servicos h2 {
+  font-size: 3em;
+  margin: 0 0 20px;
+  color: #0d121e;
+}
+.container-servicos h4 {
+  margin: 0 20%;
+  font-weight: 100;
+}
+
+.container-cards {
+  display: flex;
+  gap: 30px;
+  margin: 50px 100px 0;
+  justify-content: center;
+  padding: 15px;
+}
+.servico1,
+.servico2,
+.servico3 {
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 1px 1px 10px #000000c0;
+  font-weight: bold;
+  color: #0d121e;
+}
+.info-valor {
+  padding: 10px 15px;
+  justify-content: space-between;
+  display: flex;
+}
+
+.info-valor button {
+  border: 0;
+  background-color: #0d121e;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 50px;
+}
+
+.icons {
+  text-decoration: none;
+}
+.icons:nth-child(2) {
+  margin: 0 0 0 20px;
+}
+
+.icons img {
+  width: 100%;
+}
+.logo-footer {
+  display: flex;
+  justify-content: center;
+  margin: 50px 0;
+}
+
+.logo-footer img {
+  width: 90%;
+}
+.links-barber {
+  display: flex;
+  gap: 40px;
+}
+
+.funcionarios-barbar {
+  background-color: #070a14;
+  padding: 120px 90px 100px;
+  display: flex;
+  width: 100%;
+}
+.Equipe {
+  display: flex;
+  justify-content: end;
+  width: 5%;
+  margin: 0 15px;
+}
+.Equipe h2 {
+  writing-mode: vertical-rl; /* Faz o texto ficar na vertical */
+  text-orientation: upright; /* Garante que as letras fiquem normais, não deitadas */
+  font-size: 25px; /* Ajuste do tamanho da fonte */
+  font-weight: 900; /* Deixa em negrito, se quiser */
+  color: #c1c2c7;
+}
+
+.barbeiro {
+  display: flex;
+  flex-direction: column;
+}
+.barbeiro h2 {
+  color: #f0b35b;
+  position: relative;
+  top: -17%;
+  text-align: center;
+}
+.swiper-slide {
+  background-color: #070a14;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.swiper-wrapper {
+  position: relative;
+  width: 150%;
+}
+.swiper-slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.container-unidade h2 {
+  font-size: 3em;
+  margin: 0 0 50px;
+  color: #0d121e;
+}
+.container-unidade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0 20px;
+}
+
+.unidades {
+  display: flex;
+  gap: 50px;
+}
+
+.uni-discricao {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.747);
+  padding: 10px;
+  border-radius: 10px;
+  width: 60%;
+  margin: 0 auto;
+  position: relative;
+  bottom: 100px;
+  backdrop-filter: blur(4px);
+}
+.uni-discricao h4 {
+  color: rgb(255, 255, 255);
+}
+
+.what-fixe {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 3%;
+  right: 1%;
+  cursor: pointer;
+  z-index: 9999;
+  transition: transform 0.3s;
+}
+.what-fixe:hover {
+  transform: scale(1.1);
+}
+.what-fixe img {
+  width: 85%;
+}
+
+.contato-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0 50px;
+}
+
+.contato-message h2 {
+  font-size: 3em;
+  margin: 0 0 40px;
+  color: #fff;
+}
+.forms {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  align-items: center;
+}
+
+.forms input {
+  width: 68%;
+  padding: 9px;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: 0px 0px 5px #f0b35b;
+}
+
+.forms textarea {
+  width: 68%;
+  padding: 9px;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: 0px 0px 5px #f0b35b;
+  height: 150px;
+  resize: none;
+}
+
+.forms textarea:focus {
+  border: 0;
+  outline: none;
+  color: #222f50;
+}
+
+.forms input:focus {
+  border: 0;
+  outline: none;
+  color: #222f50;
+}
+
+.forms button {
+  padding: 10px 100px;
+  background-color: #f0b35b;
+  border: 0;
+  font-weight: bolder;
+  border-radius: 5px;
+  color: #070a14;
+  cursor: pointer;
+}
+.messagem-formulario {
+  display: none;
+  padding: 10px 30px;
+  background-color: none;
+  color: #fff;
+  border-radius: 5px;
+  transition: 0.5s ease;
+}
